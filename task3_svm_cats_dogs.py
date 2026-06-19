@@ -12,7 +12,6 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.svm import LinearSVC
 
 
-# Change this path if the dataset is stored somewhere else.
 DATA_DIR = r"D:\kagglecatsanddogs_5340\PetImages"
 
 IMAGE_SIZE = (128, 128)
